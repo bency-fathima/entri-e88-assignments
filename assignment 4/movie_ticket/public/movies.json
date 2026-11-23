@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "title": "Inception",
+        "genre": "Action",
+        "year": 2010,
+        "rating": 8.8
+    },
+    {
+        "id": 2,
+        "title": "The Dark Knight",
+        "genre": "Action",
+        "year": 2008,
+        "rating": 9.0
+    },
+    {
+        "id": 3,
+        "title": "3 Idiots",
+        "genre": "Comedy",
+        "year": 2009,
+        "rating": 8.4
+    },
+    {
+        "id": 4,
+        "title": "Hera Pheri",
+        "genre": "Comedy",
+        "year": 2000,
+        "rating": 8.2
+    },
+    {
+        "id": 5,
+        "title": "Interstellar",
+        "genre": "Drama",
+        "year": 2014,
+        "rating": 8.7
+    },
+    {
+        "id": 6,
+        "title": "Jawan",
+        "genre": "Action",
+        "year": 2023,
+        "rating": 7.0
+    },
+    {
+        "id": 7,
+        "title": "Premam",
+        "genre": "Drama",
+        "year": 2015,
+        "rating": 8.3
+    },
+    {
+        "id": 8,
+        "title": "Manjummel Boys",
+        "genre": "Drama",
+        "year": 2024,
+        "rating": 8.2
+    }
+]
