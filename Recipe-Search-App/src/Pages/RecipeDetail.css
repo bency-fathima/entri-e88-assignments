@@ -1,0 +1,138 @@
+
+/* Main container */
+.recipe-detail {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fffaf3;
+    border-radius: 18px;
+    color: #3d3028;
+}
+
+/* Top section */
+.recipe-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+/* Recipe image */
+.detail-image {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Recipe title */
+.recipe-title {
+    font-size: 2.3rem;
+    color: #a94f20;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+/* Recipe information */
+.recipe-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.recipe-meta span {
+    background-color: #ffead8;
+    color: #9b4b20;
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Section headings */
+.recipe-detail h3 {
+    color: #a94f20;
+    font-size: 1.5rem;
+    margin-bottom: 18px;
+}
+
+/* Ingredients section */
+.ingredients-section {
+    background-color: #fff0df;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 30px;
+}
+
+.ingredients-list {
+    list-style: none;
+    padding: 0;
+}
+
+.ingredients-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #f1d7c0;
+    font-size: 1rem;
+}
+
+.ingredients-list li:last-child {
+    border-bottom: none;
+}
+
+/* Instructions */
+.instructions-section {
+    padding: 10px 5px;
+}
+
+.instructions-text {
+    font-size: 1rem;
+    line-height: 1.9;
+    color: #5c5048;
+    white-space: pre-line;
+}
+
+/* Loading and error messages */
+.detail-message {
+    text-align: center;
+    margin: 80px auto;
+    color: #a94f20;
+    font-size: 1.2rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .recipe-detail {
+        margin: 20px 12px;
+        padding: 18px;
+    }
+
+    .recipe-header {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .detail-image {
+        height: 280px;
+    }
+
+    .recipe-title {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .detail-image {
+        height: 230px;
+    }
+
+    .recipe-title {
+        font-size: 1.5rem;
+    }
+
+    .recipe-detail h3 {
+        font-size: 1.3rem;
+    }
+}
