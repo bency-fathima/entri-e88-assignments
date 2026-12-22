@@ -1,0 +1,17 @@
+{
+  "name": "notes-api",
+  "version": "1.0.0",
+  "description": "In-memory Notes REST API using Express",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
